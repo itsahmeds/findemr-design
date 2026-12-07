@@ -1,0 +1,38 @@
+# FindEMR — Brand & Design System
+
+> Brand kit for FindEMR, which helps clinics and healthcare organisations choose the right EMR/EHR software ("We are here to help you choose the best EMR software"). Signature: warm charcoal (#2B2726) surfaces + FindEMR Orange (#FB5614) signal; the mark is a stethoscope whose chest piece is a magnifying glass, with a heartbeat line. Type: Open Sans (website) + Poppins (brand/display, logo wordmark). This repo holds design tokens, logos, fonts, favicons, social templates and the v1.0 brand guidelines.
+
+## Start here (authoritative)
+- [DESIGN.md](./DESIGN.md): All design tokens as YAML (colors, typography, spacing, radii, shadows, components) + prose usage rules. The source of truth; never invent values.
+- [README.md](./README.md): Full repo map, asset inventory, usage and provenance notes.
+- [AGENTS.md](./AGENTS.md): "If you need X, use Y" for AI agents + hard rules and gotchas.
+
+## Logos (prefer SVG)
+- 1. Logos/SVG/FindEMR-logo-light.svg: Full logo, white "Find" + orange "EMR": use on DARK backgrounds.
+- 1. Logos/SVG/FindEMR-logo-dark.svg: Full logo, ink "Find" + orange "EMR": use on LIGHT backgrounds.
+- 1. Logos/SVG/Type/: Wordmark only, light & dark.
+- 1. Logos/SVG/Mono/: One-colour logo, white & black.
+- 1. Logos/Icon/SVG/: Mark only: Primary.svg (charcoal tile, the app icon), Primary-orange.svg, Mark.svg, Mark-light.svg, Black.svg, White.svg.
+- 1. Logos/SVG/Favicon/: Favicon-scale marks (tile + transparent).
+- PNG and WEBP copies live in 1. Logos/PNG/ and 1. Logos/WEBP/.
+
+## Fonts (SIL Open Font License)
+- 5. Fonts/Poppins,Open_Sans/Open_Sans/: Open Sans, the website typeface (variable + static; headings 600–800, body 400).
+- 5. Fonts/Poppins,Open_Sans/Poppins/: Poppins, the brand typeface (logo wordmark is SemiBold at 94% width; display 600–700).
+
+## Favicon
+- 6. Favicon/favicon/: Web set (.ico, .svg, PNGs, site.webmanifest with name "FindEMR", theme #2B2726).
+- 6. Favicon/favicon-code.txt: <head> install snippet.
+
+## Social media
+- 4. Social Media/: LinkedIn, Facebook and YouTube covers (dark + light) and profile pictures.
+
+## Brand guidelines
+- Brand Guidelines/FindEMR Brand Identity Guidelines v1.0.pdf: Brand book (14 pages).
+- Brand Guidelines/page-01.png … page-14.png: One image per page (01 Brand, 02 Logo, 03 Color, 04 Typography, 05 Interface elements, 06 Applications).
+- Brand Guidelines/source/brand-guidelines.html: Editable source.
+
+## Core tokens (quick)
+- Colors: orange #FB5614 (signal), orange-bright #FF5A1F, orange-deep #E84D15, charcoal #2B2726 (anchor), ink #262626, white #FFFFFF, peach #FFF7F4 / #FFF0EA, mist #F0F1F4, star #FFA810, body text #333333, muted #6F6966, border #EBE7E5.
+- Type: Open Sans (website), Poppins (brand display, logo).
+- Notes: the logo SVGs are a vector redraw of the live PNG logo. Folder names contain spaces and leading numbers: quote in shells, percent-encode in URLs.

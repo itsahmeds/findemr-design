@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>FindEMR Brand Identity Guidelines v1.0</title><style>
+@font-face{font-family:'Poppins';src:url('../../5.%20Fonts/Poppins,Open_Sans/Poppins/Poppins-SemiBold.ttf') format('truetype');font-weight:600;font-style:normal;}@font-face{font-family:'Poppins';src:url('../../5.%20Fonts/Poppins,Open_Sans/Poppins/Poppins-Bold.ttf') format('truetype');font-weight:700;font-style:normal;}@font-face{font-family:'Poppins';src:url('../../5.%20Fonts/Poppins,Open_Sans/Poppins/Poppins-Medium.ttf') format('truetype');font-weight:500;font-style:normal;}
+@font-face{font-family:'Open Sans';src:url('../../5.%20Fonts/Poppins,Open_Sans/Open_Sans/static/OpenSans-Regular.ttf') format('truetype');font-weight:400;font-style:normal;}@font-face{font-family:'Open Sans';src:url('../../5.%20Fonts/Poppins,Open_Sans/Open_Sans/static/OpenSans-SemiBold.ttf') format('truetype');font-weight:600;font-style:normal;}@font-face{font-family:'Open Sans';src:url('../../5.%20Fonts/Poppins,Open_Sans/Open_Sans/static/OpenSans-Bold.ttf') format('truetype');font-weight:700;font-style:normal;}@font-face{font-family:'Open Sans';src:url('../../5.%20Fonts/Poppins,Open_Sans/Open_Sans/static/OpenSans-ExtraBold.ttf') format('truetype');font-weight:800;font-style:normal;}
+@page { size: 1920px 1080px; margin: 0 }
+* { box-sizing: border-box; margin: 0; padding: 0 }
+html, body { background: #888 }
+body { font-family: 'Open Sans', sans-serif; color: #333; -webkit-print-color-adjust: exact; print-color-adjust: exact }
+.page { width: 1920px; height: 1080px; position: relative; overflow: hidden; padding: 110px 140px; page-break-after: always; break-after: page; background: #fff }
+.page.light { background: #fff }
+.page.dark { background: #2B2726; color: #fff }
+.kicker { font: 600 22px 'Poppins'; color: #FB5614; letter-spacing: .02em; margin-bottom: 18px }
+h2 { font: 600 64px/1.1 'Poppins'; color: #262626; margin-bottom: 56px; max-width: 1500px }
+h2 em { font-style: normal; color: #FB5614 }
+h3 { font: 600 28px 'Poppins'; color: #262626; margin-bottom: 14px }
+p, li, td, th, dd, dt, figcaption { font-size: 24px; line-height: 1.55 }
+code { font: 600 21px Consolas, monospace; background: #FFF0EA; color: #E84D15; padding: 2px 8px; border-radius: 6px }
+footer { position: absolute; left: 140px; right: 140px; bottom: 50px; display: flex; justify-content: space-between; font: 500 18px 'Poppins'; color: #9a9290 }
+.cover { display: flex; flex-direction: column; justify-content: center }
+.cover .cover-logo { width: 620px; margin-bottom: 90px }
+.cover h1 { font: 600 112px/1.02 'Poppins'; color: #fff }
+.cover .meta { font: 500 28px 'Poppins'; color: #D8D3D1; margin-top: 40px }
+.cover .ecg { position: absolute; left: 0; bottom: 150px }
+.back { align-items: center; text-align: center } .back .cover-logo { margin-bottom: 30px }
+.toc { list-style: none; margin-top: 30px; columns: 2; column-gap: 140px }
+.toc li { font: 600 54px 'Poppins'; color: #262626; padding: 26px 0; border-bottom: 2px solid #EBE7E5; break-inside: avoid }
+.toc li b { color: #FB5614; font-weight: 600; margin-right: 34px }
+.cols { display: grid; grid-template-columns: 1fr 1fr; gap: 110px } .cols.three { grid-template-columns: repeat(3, 1fr); gap: 70px; margin-top: 56px }
+.traits { list-style: none } .traits li { padding: 10px 0; border-bottom: 1px solid #EBE7E5 } .traits b { color: #262626 }
+.duo { display: grid; grid-template-columns: 1fr 1fr; gap: 40px }
+.panel { border-radius: 24px; display: flex; align-items: center; justify-content: center; height: 300px; padding: 40px }
+.panel img { max-width: 78%; max-height: 64% }
+.panel.dark { background: #2B2726 } .panel.white { background: #fff; box-shadow: inset 0 0 0 2px #EBE7E5 } .panel.orange { background: #FB5614 } .panel.mist { background: #F0F1F4 }
+.panel.icons { gap: 34px } .panel.icons img { height: 140px; width: auto; max-width: none }
+.grid6 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 36px 40px }
+.grid6 .panel { height: 250px } figcaption { margin-top: 14px; font-size: 21px; color: #6F6966 } figcaption b { color: #D7261E; font-size: 28px; margin-right: 6px }
+.bad { overflow: hidden } .bad img { max-width: 62% }
+.fake { font: 700 66px Georgia, serif; color: #262626; display: flex; align-items: center; gap: 14px } .fake img { height: 74px } .fake span { color: #FB5614 }
+.clear .zone { border: 3px dashed #FB5614; padding: 64px; display: inline-block; border-radius: 8px; position: relative; background: #FFF7F4 }
+.clear .zone img { width: 560px; display: block; outline: 2px solid rgba(251,86,20,.25) }
+.clear .zone::before, .clear .zone::after { content: 'x'; position: absolute; font: 600 28px 'Poppins'; color: #FB5614 }
+.clear .zone::before { top: 12px; left: 50%; } .clear .zone::after { left: 20px; top: 45% }
+.cap { margin-top: 26px; color: #6F6966 }
+.spec { border-collapse: collapse; width: 100%; margin-bottom: 50px } .spec th, .spec td { text-align: left; padding: 18px 10px; border-bottom: 2px solid #EBE7E5 } .spec th { font: 600 22px 'Poppins'; color: #FB5614 }
+.mins { display: flex; align-items: center; gap: 40px; background: #F0F1F4; border-radius: 16px; padding: 30px } .mins span { font-size: 20px; color: #6F6966 }
+.swatches { display: grid; gap: 34px } .swatches.four { grid-template-columns: repeat(4, 1fr) } .swatches.six { grid-template-columns: repeat(6, 1fr); gap: 24px }
+.chip { height: 300px; border-radius: 20px; display: flex; align-items: flex-end; padding: 22px } .chip span { font: 600 26px 'Poppins' }
+.six .chip { height: 210px } .six .chip span { font-size: 21px } .six p, .six dd, .six dt { font-size: 19px }
+.sw dl { display: grid; grid-template-columns: 70px 1fr; margin: 18px 0 8px } .sw dt { color: #9a9290; font-weight: 600 } .sw dd { color: #262626; font-weight: 600 } .sw p { color: #6F6966; font-size: 21px; line-height: 1.45 }
+.ratio { display: flex; height: 92px; border-radius: 16px; overflow: hidden; margin-top: 50px } .ratio span { display: flex; align-items: center; padding: 0 22px; font: 600 20px 'Poppins'; color: #262626 }
+.pop { font-family: 'Poppins' } .os { font-family: 'Open Sans' }
+.spec-type .big { font-size: 220px; line-height: 1; color: #262626; font-weight: 600 } .spec-type .big.os { font-weight: 700 }
+.spec-type .sample { font-size: 36px; line-height: 1.3; color: #262626; margin-top: 26px } .spec-type .sample.pop { font-weight: 600 }
+.scale { border-collapse: collapse; width: 100% } .scale td:nth-child(2) { zoom: 1.4 } .scale td { padding-top: 14px !important; padding-bottom: 14px !important } .scale td { padding: 28px 10px; border-bottom: 2px solid #EBE7E5; vertical-align: middle } .scale td:first-child { font: 600 22px 'Poppins'; color: #FB5614; width: 280px } .scale td:last-child { color: #6F6966; font-size: 21px; width: 520px }
+.ui { display: grid; grid-template-columns: 1fr 1fr; gap: 54px 90px } .ui p { font-size: 20px; color: #6F6966; margin-top: 16px }
+.row { display: flex; gap: 22px; align-items: center; flex-wrap: wrap }
+.btn { display: inline-flex; align-items: center; height: 56px; padding: 0 30px; border-radius: 999px; font: 400 20px 'Open Sans'; color: #fff }
+.btn.primary { background: #FB5614 } .btn.nav { background: #FF5A1F; font-size: 17px; height: 48px } .btn.ghost { color: #FB5614; box-shadow: inset 0 0 0 2px #FB5614 } .btn.small { height: 40px; font-size: 15px; padding: 0 20px }
+.search { display: flex; align-items: center; justify-content: space-between; height: 72px; border-radius: 999px; background: #fff; box-shadow: 0 0 0 2px #EBE7E5; padding: 0 8px 0 34px; max-width: 620px } .search span { color: #999; font-size: 21px } .search b { background: #FB5614; color: #fff; border-radius: 999px; height: 58px; padding: 0 30px; display: flex; align-items: center; font: 600 24px 'Open Sans' }
+.card { border: 2px solid #EBE7E5; border-radius: 12px; padding: 26px 30px; max-width: 420px } .card b { font: 700 22px 'Poppins'; color: #2B2726; display: block } .card span { color: #FFA810; font-size: 26px; letter-spacing: 3px } .card p { margin-top: 6px }
+.nav { background: #2B2726; height: 72px; border-radius: 12px; display: flex; align-items: center; gap: 30px; padding: 0 24px; box-shadow: 0 2px 12px rgba(0,0,0,.35) } .nav img { height: 34px } .nav > span:not(.btn) { color: #fff; font-size: 17px }
+.apps { display: grid; grid-template-columns: 1fr 1fr; gap: 30px } .apps .wide { width: 100%; border-radius: 12px } .apps .row { grid-column: 1 / -1; gap: 44px }
+.apps .prof { width: 170px; border-radius: 50% } .apps .tile { width: 150px } .apps .fav { width: 48px } .apps .row p { font-size: 22px; color: #6F6966; max-width: 760px }
+body.one .page { display: none } body.one .page.show { display: block } body.one .page.cover.show { display: flex }
+</style></head>
+<body>
+<section class="page dark cover"><img class="cover-logo" src="../../1.%20Logos/SVG/FindEMR-logo-light.svg" alt="FindEMR"><h1>Brand Identity<br>Guidelines</h1><p class="meta">Version 1.0 &middot; December 2026</p><svg class="ecg" width="1920" height="120" viewBox="0 0 1920 120"><polyline points="0.0,60.0 120.0,60.0 134.3,58.7 159.0,22.3 189.4,76.6 231.0,-34.6 267.7,126.8 304.1,28.3 339.4,70.9 380.0,21.3 720.0,60.0 734.3,58.7 759.0,22.3 789.4,76.6 831.0,-34.6 867.7,126.8 904.1,28.3 939.4,70.9 980.0,21.3 1320.0,60.0 1334.3,58.7 1359.0,22.3 1389.4,76.6 1431.0,-34.6 1467.7,126.8 1504.1,28.3 1539.4,70.9 1580.0,21.3 1920.0,60.0" fill="none" stroke="#FB5614" stroke-opacity="0.3" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/></svg></section>
+<section class="page light"><h2 class="kicker">Contents</h2><ol class="toc">
+  <li><b>01</b>Brand</li><li><b>02</b>Logo</li><li><b>03</b>Color</li><li><b>04</b>Typography</li><li><b>05</b>Interface elements</li><li><b>06</b>Applications</li></ol><footer><span>FindEMR Brand Identity Guidelines</span><span>02</span></footer></section>
+<section class="page light"><p class="kicker">01 &middot; Brand</p><h2>We are here to help you choose the <em>best EMR software</em>.</h2>
+  <div class="cols"><div><h3>What FindEMR does</h3><p>FindEMR helps clinics and healthcare organisations find the right EMR/EHR software. The team researches the market, compares vendors and gives practices personalised recommendations.</p></div>
+  <div><h3>How the brand should feel</h3><ul class="traits"><li><b>Helpful</b> — a guide, not a salesperson.</li><li><b>Clinical and clear</b> — clean layouts, plain language.</li><li><b>Warm</b> — charcoal and orange, not cold hospital blue.</li><li><b>Trustworthy</b> — research first, then recommendations.</li></ul></div></div><footer><span>FindEMR Brand Identity Guidelines</span><span>03</span></footer></section>
+<section class="page light"><p class="kicker">02 &middot; Logo</p><h2>The primary logo</h2>
+  <div class="duo"><div class="panel dark"><img src="../../1.%20Logos/SVG/FindEMR-logo-light.svg" alt=""></div><div class="panel white"><img src="../../1.%20Logos/SVG/FindEMR-logo-dark.svg" alt=""></div></div>
+  <div class="cols three"><div><h3>The mark</h3><p>A stethoscope whose chest piece is a magnifying glass, with a heartbeat line across it: finding the right medical software.</p></div>
+  <div><h3>The wordmark</h3><p>Poppins SemiBold, set slightly narrow. "Find" takes the base color; "EMR" is always FindEMR Orange.</p></div>
+  <div><h3>Which file</h3><p>The file suffix is the logo's own color. Use <code>-light</code> on dark backgrounds and <code>-dark</code> on light backgrounds.</p></div></div><footer><span>FindEMR Brand Identity Guidelines</span><span>04</span></footer></section>
+<section class="page light"><p class="kicker">02 &middot; Logo</p><h2>Clear space and minimum size</h2>
+  <div class="cols"><div class="clear"><div class="zone"><img src="../../1.%20Logos/SVG/FindEMR-logo-dark.svg" alt=""></div><p class="cap">Keep a clear area around the logo at least as tall as the <b>E</b> in the wordmark (marked <b>x</b>).</p></div>
+  <div><table class="spec"><tr><th></th><th>Screen</th><th>Print</th></tr><tr><td>Full logo</td><td>120 px wide</td><td>30 mm wide</td></tr><tr><td>Wordmark only</td><td>90 px wide</td><td>22 mm wide</td></tr><tr><td>Icon</td><td>16 px</td><td>6 mm</td></tr></table>
+  <div class="mins"><img src="../../1.%20Logos/SVG/FindEMR-logo-dark.svg" style="width:120px" alt=""><img src="../../1.%20Logos/Icon/SVG/Mark.svg" style="width:16px" alt=""><span>Actual minimum sizes</span></div></div></div><footer><span>FindEMR Brand Identity Guidelines</span><span>05</span></footer></section>
+<section class="page light"><p class="kicker">02 &middot; Logo</p><h2>Logo versions</h2><div class="grid6">
+  <figure><div class="panel dark"><img src="../../1.%20Logos/SVG/FindEMR-logo-light.svg" alt=""></div><figcaption>Light &middot; on charcoal or photos with a dark scrim</figcaption></figure>
+  <figure><div class="panel white"><img src="../../1.%20Logos/SVG/FindEMR-logo-dark.svg" alt=""></div><figcaption>Dark &middot; on white and peach</figcaption></figure>
+  <figure><div class="panel orange"><img src="../../1.%20Logos/SVG/Mono/FindEMR-logo-white.svg" alt=""></div><figcaption>White &middot; one-color, e.g. on orange</figcaption></figure>
+  <figure><div class="panel white"><img src="../../1.%20Logos/SVG/Mono/FindEMR-logo-black.svg" alt=""></div><figcaption>Black &middot; one-color print, fax, stamps</figcaption></figure>
+  <figure><div class="panel dark"><img src="../../1.%20Logos/SVG/Type/FindEMR-logotype-light.svg" alt=""></div><figcaption>Wordmark only &middot; when the icon appears nearby</figcaption></figure>
+  <figure><div class="panel mist icons"><img src="../../1.%20Logos/Icon/SVG/Primary.svg" alt=""><img src="../../1.%20Logos/Icon/SVG/Primary-orange.svg" alt=""><img src="../../1.%20Logos/Icon/SVG/Mark.svg" alt=""></div><figcaption>Icon &middot; app icons, favicons, profile pictures</figcaption></figure></div><footer><span>FindEMR Brand Identity Guidelines</span><span>06</span></footer></section>
+<section class="page light"><p class="kicker">02 &middot; Logo</p><h2>Don't</h2><div class="grid6">
+  <figure><div class="panel white bad"><img src="../../1.%20Logos/SVG/FindEMR-logo-dark.svg" style="transform:scaleX(1.45)" alt=""></div><figcaption><b>&times;</b> Stretch or squash the logo</figcaption></figure><figure><div class="panel white bad"><img src="../../1.%20Logos/SVG/FindEMR-logo-dark.svg" style="transform:rotate(-14deg)" alt=""></div><figcaption><b>&times;</b> Rotate it</figcaption></figure><figure><div class="panel white bad"><img src="../../1.%20Logos/SVG/FindEMR-logo-dark.svg" style="filter:hue-rotate(170deg)" alt=""></div><figcaption><b>&times;</b> Recolor it</figcaption></figure>
+  <figure><div class="panel dark bad"><img src="../../1.%20Logos/SVG/FindEMR-logo-dark.svg" style="" alt=""></div><figcaption><b>&times;</b> Put the dark logo on a dark background</figcaption></figure><figure><div class="panel white bad"><img src="../../1.%20Logos/SVG/FindEMR-logo-dark.svg" style="filter:drop-shadow(10px 12px 6px rgba(0,0,0,.55))" alt=""></div><figcaption><b>&times;</b> Add shadows, glows or outlines</figcaption></figure>
+  <figure><div class="panel white bad"><span class="fake"><img src="../../1.%20Logos/Icon/SVG/Mark.svg" alt="">Find<span>EMR</span></span></div><figcaption><b>&times;</b> Retype the wordmark in another font</figcaption></figure></div><footer><span>FindEMR Brand Identity Guidelines</span><span>07</span></footer></section>
+<section class="page light"><p class="kicker">03 &middot; Color</p><h2>Primary colors</h2><div class="swatches four">
+  <div class="sw"><div class="chip" style="background:#FB5614;"><span style="color:#fff">FindEMR Orange</span></div><dl><dt>HEX</dt><dd>#FB5614</dd><dt>RGB</dt><dd>251, 86, 20</dd></dl><p>The signal. Logo "EMR", the heartbeat, primary buttons, hero headings.</p></div>
+  <div class="sw"><div class="chip" style="background:#2B2726;"><span style="color:#fff">Charcoal</span></div><dl><dt>HEX</dt><dd>#2B2726</dd><dt>RGB</dt><dd>43, 39, 38</dd></dl><p>The anchor. Navigation, dark heroes, the icon tile.</p></div>
+  <div class="sw"><div class="chip" style="background:#262626;"><span style="color:#fff">Ink</span></div><dl><dt>HEX</dt><dd>#262626</dd><dt>RGB</dt><dd>38, 38, 38</dd></dl><p>Dark logo, headings on light backgrounds, footer.</p></div>
+  <div class="sw"><div class="chip" style="background:#FFFFFF;box-shadow:inset 0 0 0 2px #EBE7E5;"><span style="color:#262626">White</span></div><dl><dt>HEX</dt><dd>#FFFFFF</dd><dt>RGB</dt><dd>255, 255, 255</dd></dl><p>Main canvas, cards, text on charcoal.</p></div></div><footer><span>FindEMR Brand Identity Guidelines</span><span>08</span></footer></section>
+<section class="page light"><p class="kicker">03 &middot; Color</p><h2>Supporting colors</h2><div class="swatches six">
+  <div class="sw"><div class="chip" style="background:#FF5A1F;"><span style="color:#fff">Orange Bright</span></div><dl><dt>HEX</dt><dd>#FF5A1F</dd><dt>RGB</dt><dd>255, 90, 31</dd></dl><p>Navigation call-to-action.</p></div><div class="sw"><div class="chip" style="background:#E84D15;"><span style="color:#fff">Orange Deep</span></div><dl><dt>HEX</dt><dd>#E84D15</dd><dt>RGB</dt><dd>232, 77, 21</dd></dl><p>Hover and pressed states.</p></div>
+  <div class="sw"><div class="chip" style="background:#FFF7F4;"><span style="color:#262626">Peach</span></div><dl><dt>HEX</dt><dd>#FFF7F4</dd><dt>RGB</dt><dd>255, 247, 244</dd></dl><p>Warm section background.</p></div><div class="sw"><div class="chip" style="background:#FFF0EA;"><span style="color:#262626">Peach Mid</span></div><dl><dt>HEX</dt><dd>#FFF0EA</dd><dt>RGB</dt><dd>255, 240, 234</dd></dl><p>Highlight panels, badges.</p></div>
+  <div class="sw"><div class="chip" style="background:#F0F1F4;"><span style="color:#262626">Mist</span></div><dl><dt>HEX</dt><dd>#F0F1F4</dd><dt>RGB</dt><dd>240, 241, 244</dd></dl><p>Cool section background.</p></div><div class="sw"><div class="chip" style="background:#FFA810;"><span style="color:#262626">Star Amber</span></div><dl><dt>HEX</dt><dd>#FFA810</dd><dt>RGB</dt><dd>255, 168, 16</dd></dl><p>Star ratings only.</p></div></div>
+  <div class="ratio"><span style="flex:46;background:#fff;box-shadow:inset 0 0 0 2px #EBE7E5">White &amp; light neutrals</span><span style="flex:30;background:#2B2726;color:#fff">Charcoal / Ink</span><span style="flex:14;background:#FB5614;color:#fff">Orange</span><span style="flex:10;background:#FFF7F4">Peach</span></div><p class="cap">Recommended balance. Orange is for emphasis and action; it should rarely fill a whole screen.</p><footer><span>FindEMR Brand Identity Guidelines</span><span>09</span></footer></section>
+<section class="page light"><p class="kicker">04 &middot; Typography</p><h2>Two typefaces</h2><div class="cols">
+  <div class="spec-type"><p class="big pop">Aa</p><h3>Poppins</h3><p>Logo wordmark, display headlines, campaign and social graphics. Use SemiBold (600) and Bold (700).</p><p class="pop sample">We are here to help you choose the best EMR software.</p></div>
+  <div class="spec-type"><p class="big os">Aa</p><h3>Open Sans</h3><p>Website headings, body text, navigation, buttons and forms. Use Regular (400), SemiBold (600), Bold (700) and ExtraBold (800).</p><p class="os sample">We do extensive research to examine only the best solutions available in the EMR market.</p></div></div>
+  <p class="cap">Both are free under the SIL Open Font License and ship in <code>5. Fonts/</code>.</p><footer><span>FindEMR Brand Identity Guidelines</span><span>10</span></footer></section>
+<section class="page light"><p class="kicker">04 &middot; Typography</p><h2>Type scale (website)</h2><table class="scale">
+  <tr><td>Hero heading</td><td class="os" style="font-size:40px;font-weight:600;color:#FB5614">Find the right EMR</td><td>Open Sans 600 &middot; 40px &middot; orange</td></tr>
+  <tr><td>Section heading</td><td class="os" style="font-size:24px;font-weight:700;color:#262626">Popular EMR Software</td><td>Open Sans 700 &middot; 24px / 27px</td></tr>
+  <tr><td>Card title</td><td class="pop" style="font-size:18px;font-weight:700;color:#2B2726">athenahealth EHR</td><td>Poppins 700 &middot; 18px</td></tr>
+  <tr><td>Body</td><td class="os" style="font-size:16px;color:#333">Compare features, pricing and reviews in one place.</td><td>Open Sans 400 &middot; 16px / 27px &middot; #333333</td></tr>
+  <tr><td>Small print</td><td class="os" style="font-size:12.5px;color:#6F6966">Updated December 2026</td><td>Open Sans 400 &middot; 12.5px &middot; #6F6966</td></tr></table><p class="cap">Samples are shown at 140% of their real size.</p><footer><span>FindEMR Brand Identity Guidelines</span><span>11</span></footer></section>
+<section class="page light"><p class="kicker">05 &middot; Interface elements</p><h2>Buttons, search and cards</h2><div class="ui">
+  <div><h3>Buttons</h3><div class="row"><span class="btn primary">Chat with a FindEMR Expert!</span><span class="btn nav">Talk to an Expert</span><span class="btn ghost">Compare vendors</span></div><p>Pill shape, orange fill, white text. One primary button per view.</p></div>
+  <div><h3>Search</h3><div class="search"><span>Search EMR software</span><b>Go</b></div><p>White pill, 60px tall, orange round button.</p></div>
+  <div><h3>Card</h3><div class="card"><b>Cloud-Based EMR</b><span>&#9733;&#9733;&#9733;&#9733;&#9734;</span><p>White, 12px radius, 1px #EBE7E5 border.</p></div></div>
+  <div><h3>Navigation</h3><div class="nav"><img src="../../1.%20Logos/SVG/FindEMR-logo-light.svg" alt=""><span>Medical Software</span><span>Resources</span><span class="btn nav small">Talk to an Expert</span></div><p>Charcoal bar, 64px, soft shadow.</p></div></div><footer><span>FindEMR Brand Identity Guidelines</span><span>12</span></footer></section>
+<section class="page light"><p class="kicker">06 &middot; Applications</p><h2>Social media and icons</h2><div class="apps">
+  <img class="wide" src="../../4.%20Social%20Media/LinkedIn/Personal-cover-dark.png" alt=""><img class="wide" src="../../4.%20Social%20Media/Facebook/Cover-light.png" alt="">
+  <div class="row"><img class="prof" src="../../4.%20Social%20Media/LinkedIn/Profile%201000x1000.png" alt=""><img class="tile" src="../../1.%20Logos/Icon/SVG/Primary.svg" alt=""><img class="fav" src="../../6.%20Favicon/favicon/favicon.svg" alt=""><p>Profile picture, app icon and favicon all use the charcoal tile with the white and orange mark.</p></div></div><footer><span>FindEMR Brand Identity Guidelines</span><span>13</span></footer></section>
+<section class="page dark cover back"><img class="cover-logo" src="../../1.%20Logos/SVG/FindEMR-logo-light.svg" alt="FindEMR"><p class="meta">findemr.com</p><svg class="ecg" width="1920" height="120" viewBox="0 0 1920 120"><polyline points="0.0,60.0 120.0,60.0 134.3,58.7 159.0,22.3 189.4,76.6 231.0,-34.6 267.7,126.8 304.1,28.3 339.4,70.9 380.0,21.3 720.0,60.0 734.3,58.7 759.0,22.3 789.4,76.6 831.0,-34.6 867.7,126.8 904.1,28.3 939.4,70.9 980.0,21.3 1320.0,60.0 1334.3,58.7 1359.0,22.3 1389.4,76.6 1431.0,-34.6 1467.7,126.8 1504.1,28.3 1539.4,70.9 1580.0,21.3 1920.0,60.0" fill="none" stroke="#FB5614" stroke-opacity="0.3" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/></svg></section>
+<script>
+  // ?page=N shows a single page (used to export page-NN.png)
+  const n = +new URLSearchParams(location.search).get('page');
+  if (n) { document.body.classList.add('one'); document.querySelectorAll('.page')[n - 1].classList.add('show'); }
+</script>
+</body></html>
